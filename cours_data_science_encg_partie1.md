@@ -4,7 +4,7 @@
 
 
 
-<img src="image1.jpg" style="height:264px;margin-right:232px"/>
+<img width="859" height="1280" alt="image" src="https://github.com/user-attachments/assets/8a28f34a-cce9-44a7-b824-05fa007f4a53" />
 
 
 ## École Nationale de Commerce et de Gestion (ENCG) - 
